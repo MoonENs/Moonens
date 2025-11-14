@@ -1,4 +1,3 @@
-[image needs to go here so if doesn't show it broken :sob:](https://ibb.co/TBfvZR4b)
-#  
-[![GitHub Trends SVG](https://api.githubtrends.io/user/svg/avgupta456/langs)](https://githubtrends.io)
-a
+[![sts](https://github-readme-stats.vercel.app/api?username=moonens)](https://github.com/anuraghazra/github-readme-stats)
+# 
+![__](https://skillicons.dev/icons?i=lua,elixir,powershell,python,javascript,discordjs,discord,visualstudio,vscode,replit)
